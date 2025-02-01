@@ -1,1 +1,8 @@
-This is the page for lab 1
+# Summary
+# Materials
+# Assembly Procedure
+# Test Equipment
+# Test Procedures
+# Test Results
+# Discussions
+# Conclusion 
