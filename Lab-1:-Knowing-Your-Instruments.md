@@ -1,4 +1,4 @@
-# Lab 1: Knowing Your Instrument
+# Lab 1: Knowing Your Instruments
 ### By: Will Faulkner and Lauren Lanham
 ### February 3rd 2025
 ## Summary
@@ -25,7 +25,7 @@
 |Brown, Black, Black, Gold| 10 ohms| 5% | 10.5 Ohms| 9.5 Ohms| 11.1 Ohms 
 |Brown, Green, Brown, Gold| 150 Ohm| 5% | 157.5 Ohms| 142.5 Ohms| 148 Ohms
 |Orange, Orange, Red Gold,| 3300 Ohm| 5% | 3465 Ohms| 3135 Ohms| 3.31 kiloohms
-|Brown. Green, Green, Gold|1.5 M Ohm|5%|1.575 Megaohms|1.425 Megaohms| 1.494 Megaohms
+|Brown. Green, Green, Gold|1.5 Megaohm|5%|1.575 Megaohms|1.425 Megaohms| 1.494 Megaohms
 ### Test 2: Verifying Capacitance
 |Capacitance Code|Expected Capacitance|Measured Capacitance|Polar|
 |---|---|---|---|
@@ -47,6 +47,13 @@
 |Measurement Features of Oscilloscope| 6.3 Volts| 2.15 Kilohertz
 |DMM| 4.22 Volts| 2.14 Kilohertz|
 ## Discussions
+### Test 1 Results Discussion
+While working with the resistors to confirm that they were all within the allowable resistance, we noticed the 10 Ohms resistor initially appeared to be out of tolerance, reading 11.1 Ohms. That is the value we recorded in the table above. However, upon further investigation, we measured the resistance of the cables and subtracted the value from the resistance measurement. This brought the resistance of the 10 Ohm resistor down from 11.1 Ohms to 10 Ohms, which qualifies the resistor to be in a tolerable value.
+### Test 2 Results Discussion
+For the capacitors, the DMM does agree with the expected values based on the number code on the resistors, with the exception of the last ceramic capacitor. For this capacitor, the capacitance was expected to be 22 Picofarads, however, the digital multimeter has a minimum capacitance of 0.3 Nanofarads that it is capable of measuring. We determined this by touching the leads of the multimeter together and reading a capacitance of 0.3 NanoFarads. Another observation we made during this lab was that the electrolytic capacitor, which typically is polarized, did not produce a negative capacitance value when the leads were switched on the DMM. Our conclusion here is that the DMM filters out the negative capacitance and always reports the capacitance as positive, whether you have the polarity correct or not.
+### Test 3 Results Discussion
+
+### Test 4 Results Discussion
 
 ## Conclusion 
 
