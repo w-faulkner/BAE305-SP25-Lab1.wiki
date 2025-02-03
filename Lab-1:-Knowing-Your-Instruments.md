@@ -24,7 +24,7 @@
 |---|---|---|---|---|---|
 |Brown, Black, Black, Gold| 10 ohms| 5% | 10.5 Ohms| 9.5 Ohms| 11.1 Ohms 
 |Brown, Green, Brown, Gold| 150 Ohm| 5% | 157.5 Ohms| 142.5 Ohms| 148 Ohms
-|Orange, Orange, Red Gold,| 3300 Ohm| 5% | 3465 Ohms| 3135 Ohms| 3.31 kiloohms
+|Orange, Orange, Red Gold,| 3300 Ohm| 5% | 3465 Ohms| 3135 Ohms| 3.31 Kiloohms
 |Brown. Green, Green, Gold|1.5 Megaohm|5%|1.575 Megaohms|1.425 Megaohms| 1.494 Megaohms
 ### Test 2: Verifying Capacitance
 |Capacitance Code|Expected Capacitance|Measured Capacitance|Polar|
