@@ -2,7 +2,7 @@
 ### By: Will Faulkner and Lauren Lanham
 ### February 3rd 2025
 ## Summary
-Lauren Lanham 
+ 
 
 ## Materials
 * Four Resistors of varying resistance
