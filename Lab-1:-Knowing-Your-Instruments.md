@@ -1,6 +1,7 @@
 # Lab 1: Knowing Your Instruments
 ### By: Will Faulkner and Lauren Lanham
 ### February 3rd 2025
+***
 ## Summary
  In this lab, we learned how to use a Digital Multimeter, an oscilloscope, function generator, and a direct current supply. Using these pieces of equipment, we learned how to measure resistance, capacitance, voltage outputs, and outputs from the function generator. First, we learned how to read resistors and capacitors. Then, we used the multimeter to compare the expected value to the real value. Next, we compared the voltage output from the D.C. Power Supply with the measured output according to the multimeter. Lastly, we connected the function generator to the oscilloscope. We used four different methods to measure the amplitude and frequency of the sine wave.  
 
@@ -10,7 +11,15 @@
 * One Electrolytic Capacitor
 * One 10,000 Ohm Resistor
 ## Assembly Procedure
-For the first art of this lab, Lauren and I wanted to verify the resistance of four resistors of varying unknown values. To do this we first read the color bands on the resistor. After reading the color bands, we then used a resistor band color chart and wrote down what we thought the resistance of the resistor would be. We then used the DMM to verify our results. We uses the resistance setting on the DMM and hooked the positive and negative leads to opposite ends of the resistor. The image below shows the color code of a resistor that we used and also demonstrates how we assembled the DMM leads to measure the resistance. <img src="image-url" alt="Alt Text" width="300" height="200">
+For the first part of this lab, Lauren and I wanted to verify the resistance of four resistors of varying unknown values. To do this we first read the color bands on the resistor. After reading the color bands, we then used a resistor band color chart and wrote down what we thought the resistance of the resistor would be A picture of the color bands on a resistor can be found below. We then used the DMM to verify our results. For how we used the DMM refer to the the "Test Procedures" Section of this Wiki
+<p align="left">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab1/blob/main/IMG_1981.jpg" alt="Assembling Resistors" width="300" height="200">
+<p>
+<em>An image showing the color bands of a resistor</em>
+<p>
+
+The second part of this lab dealt with reading capacitance and verifying the expected capacitance Lauren and I determined with the DMM. This was very similar to testing the resistors, where each leg of the capacitor had either the positive or negative lead attached to it. In addition, the placement of the leads onto the legs of the capacitor was not important for this lab. Even though one of the capacitors was an electrolytic capacitor, the DMM adjusts for reversed polarity.
+The third portion of this lab, we assembled 
 ## Test Equipment
 * Fluke 87 V True RMS Multimeter
 * Oscilloscope
