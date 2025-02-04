@@ -2,7 +2,7 @@
 ### By: Will Faulkner and Lauren Lanham
 ### February 3rd 2025
 ## Summary
- 
+ In this lab, we learned how to use a Digital Multimeter, an oscilloscope, function generator, and a direct current supply. Using these pieces of equipment, we learned how to measure resistance, capacitance, voltage outputs, and outputs from the function generator. First, we learned how to read resistors and capacitors. Then, we used the multimeter to compare the expected value to the real value. Next, we compared the voltage output from the D.C. Power Supply with the measured output according to the multimeter. Lastly, we connected the function generator to the oscilloscope. We used four different methods to measure the amplitude and frequency of the sine wave.  
 
 ## Materials
 * Four Resistors of varying resistance
