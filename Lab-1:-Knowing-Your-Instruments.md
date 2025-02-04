@@ -10,7 +10,7 @@
 * One Electrolytic Capacitor
 * One 10,000 Ohm Resistor
 ## Assembly Procedure
-For the first art of this lab, Lauren and I wanted to verify the resistance of four resistors of varying unknown values. To do this we first read the color bands on the resistor. After reading the color bands, we then used a resistor band color chart and wrote down what we thought the resistance of the resistor would be. We then used the DMM to verify our results. We uses the resistance setting on the DMM and hooked the positive and negative leads to opposite ends of the resistor. The image below shows the color code of a resistor that we used and also demonstrates how we hooked the DMM up to measure the resistance. 
+For the first art of this lab, Lauren and I wanted to verify the resistance of four resistors of varying unknown values. To do this we first read the color bands on the resistor. After reading the color bands, we then used a resistor band color chart and wrote down what we thought the resistance of the resistor would be. We then used the DMM to verify our results. We uses the resistance setting on the DMM and hooked the positive and negative leads to opposite ends of the resistor. The image below shows the color code of a resistor that we used and also demonstrates how we assembled the DMM leads to measure the resistance. 
 ## Test Equipment
 * Fluke 87 V True RMS Multimeter
 * Oscilloscope
