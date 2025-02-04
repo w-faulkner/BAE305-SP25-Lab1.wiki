@@ -89,9 +89,9 @@ Lastly, we connected a 10 Kohm resistor to the function generator. We set the ge
 
 Below is an image of our sinewave pictured on the oscilloscope
 <p align="left">
-<img src="https://github.com/w-faulkner/BAE305-SP25-Lab1/blob/main/IMG_2535.jpg" alt="Assembling Resistors for AC " width="300" height="400">
+<img src="https://github.com/w-faulkner/BAE305-SP25-Lab1/blob/main/IMG_1983.jpg" alt="Oscilloscope Screen Capture" width="500" height="400">
 <p>
-<em>An image showing how to hook the oscilloscope in parallel with the function generator and resistor.</em>
+<em>Oscilloscope Screen Capture</em>
 <p>
 
 ## Discussions
