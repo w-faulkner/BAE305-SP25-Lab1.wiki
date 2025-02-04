@@ -11,7 +11,7 @@
 * One Electrolytic Capacitor
 * One 10,000 Ohm Resistor
 ## Assembly Procedure
-For the first part of this lab, Lauren and I wanted to verify the resistance of four resistors of varying unknown values. To do this we first read the color bands on the resistor. After reading the color bands, we then used a resistor band color chart and wrote down what we thought the resistance of the resistor would be A picture of the color bands on a resistor can be found below. We then used the DMM to verify our results. For how we used the DMM refer to the the "Test Procedures" Section of this Wiki
+For the first part of this lab, Lauren and I wanted to verify the resistance of four resistors of varying unknown values. To do this we first read the color bands on the resistor. After reading the color bands, we then used a resistor band color chart and wrote down what we thought the resistance of the resistor would be. A picture of the color bands on a resistor can be found below. We then used the DMM to verify our results. For how we used the DMM refer to the the "Test Procedures" Section of this Wiki
 <p align="left">
 <img src="https://github.com/w-faulkner/BAE305-SP25-Lab1/blob/main/IMG_1981.jpg" alt="Assembling Resistors" width="300" height="200">
 <p>
