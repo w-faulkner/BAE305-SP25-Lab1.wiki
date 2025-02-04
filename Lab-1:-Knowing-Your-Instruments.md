@@ -1,4 +1,5 @@
 # Lab 1: Knowing Your Instruments
+***
 ### By: Will Faulkner and Lauren Lanham
 ### February 3rd 2025
 ***
@@ -108,4 +109,4 @@ When evaluating our results from test 3, where we verified the outputs of a D.C.
 After completing our analysis of AC voltage measurements, we concluded that ultimately the instruments do agree. However, an understanding of the DMM outputs AC voltage is needed to make this conclusion. As previously mentioned, we used a Fluke 87 V True RMS Multimeter. RMS stands for root mean squared. A true RMS resistor smooths out the impurities of a AC current sine wave or any other voltage wave, however this will cause the value reported by the DMM to me different by a factor of roughly the square root of 2 compared to our readings that we had with the oscilloscope. The square root of 2 factor is the RMS Value which we found using the oscilloscope. Besides the voltage reading, we also measured frequency of the sine wave. In this test, all methods agreed at a frequency around 2000 Hertz.
 
 ## Conclusion 
-Through various tasks, we measured and verified the resistance, capacitance, and voltage output of the D.C Power Supply.  We also analyzed the output of the function generator using an oscilloscope and multimeter. This exercise highlighted the importance of precise measurements, cable resistance, and cross-verifying instrument readings for reliable data.
+Through various tasks, we measured and verified the resistance, capacitance, and voltage output of the D.C Power Supply. Through of all of our tests we confirmed predicted values with readings from a DMM. We also analyzed alternating currents by using a function generator, an oscilloscope and a multimeter. This exercise highlighted the importance of precise measurements, cable resistance, and cross-verifying instrument readings with an expected resistance for reliable and accurate data.
